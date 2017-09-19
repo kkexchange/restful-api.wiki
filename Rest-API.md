@@ -540,6 +540,27 @@ order_id  | No | String | order id to cancel, multi orders are allowed with orde
 order_id returned for single order cancelation;
 for multiple orders: success contains orders successfully canceled and error contains orders fail to cancel
 
+#### Cancel All Order
+* URI: /api/v1/cancel_all_orders
+* Method: POST
+* Rate Limit: 240/m
+* Parameters:
+
+Name | Optional | Type | Description
+--- | --- | --- | ---
+api_key  | No  | String  |  apiKey
+sign  |  No |  String |  signature of request parameters
+symbol  | No  |  String |  product name
+
+* Response Example:
+
+```json
+
+{
+    "result": true
+}
+  ```
+
 #### Order Info
 * URI: /api/v1/order_info
 * Method: POST
@@ -581,7 +602,7 @@ avg_price  |  average dealed price
 order_id  |  order id
 price  |  order price
 type  |  buy:limit buy sell:limit sell buy_market:market buy sell_market:market sell
-symbol  |  producgt name
+symbol  |  product name
 deal_amount  |  deal amount
 
 #### Orders Info
@@ -628,7 +649,7 @@ avg_price  |  average dealed price
 order_id  |  order id
 price  |  order price
 type  |  buy:limit buy sell:limit sell buy_market:market buy sell_market:market sell
-symbol  |  producgt name
+symbol  |  product name
 deal_amount  |  deal amount
 
 
@@ -681,7 +702,7 @@ avg_price  |  average dealed price
 order_id  |  order id
 price  |  order price
 type  |  buy:limit buy sell:limit sell buy_market:market buy sell_market:market sell
-symbol  |  producgt name
+symbol  |  product name
 deal_amount  |  deal amount
 
 #### Exchange Rate
