@@ -27,7 +27,7 @@
         amount=1.0&api_key=c821db84-6fbd-11e4-a9e3-c86000d26d7c&price=680&symbol=btc_cny&type=buy
 
 
-  3.  MD5
+3.  MD5
 
     Add secretKey to the paramters string, the result:
 
