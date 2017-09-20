@@ -1,5 +1,4 @@
 Welcome to the restful-api wiki!
-====
 
 #### English Docs:
 
@@ -8,5 +7,5 @@ Welcome to the restful-api wiki!
 
 #### Chinese Docs:
 
-* [Authentication](https://github.com/kkexchange/restful-api/wiki/Authentication\(CN\))
+* [认证](https://github.com/kkexchange/restful-api/wiki/Authentication\(CN\))
 * [Rest API](https://github.com/kkexchange/restful-api/wiki/Rest-API\(CN\))
