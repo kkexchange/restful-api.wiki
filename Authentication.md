@@ -1,6 +1,7 @@
 #### Steps
 
 1.  Create a new API Key
+
     To create the key, go to https://kkex.com/manage-api and click 'Add API Key'.
     After set permissions and  whitelist, Just click 'Confirm'.
     Then you will get your new API Key and Secret Key.
