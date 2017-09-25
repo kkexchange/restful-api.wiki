@@ -430,57 +430,6 @@ Column | Description
 --- | ---
 order_id | order id
 
-#### Trade History
-* URI: /api/v1/trade_history
-* Method: POST
-* Rate Limit: 240/m
-* Parameters:
-
-Name | Optional | Type | Description
---- | --- | --- | ---
-api_key  | No  | String  |  apiKey
-sign  |  No |  String |  signature of request parameters
-symbol  | No  |  String |  product name
-since   | Yes  | String  | transaction id, 600 records returned since 'since'
-
-* Response Example:
-```json
-[
-    {
-        "price": "0.38682057",
-        "date_ms": "1503474730680",
-        "tid": "92",
-        "amount": "7.000000",
-        "date": "1503474731",
-        "type": "sell"
-    },
-    {
-        "price": "0.38682057",
-        "date_ms": "1503474730300",
-        "tid": "91",
-        "amount": "7.000000",
-        "date": "1503474730",
-        "type": "sell"
-    },
-    {
-        "price": "0.45962291",
-        "date_ms": "1503474730100",
-        "tid": "90",
-        "amount": "1.000000",
-        "date": "1503474730",
-        "type": "buy"
-    }
-]
-```
-
-Column | Description
---- | ---
-price | transaction price
-date_ms |  transaction time in milliseconds
-amount  |  transaction amount
-date  |  transaction time
-tid  |  transaction id
-type  |  buy/sell
 
 #### Batch Order
 * URI: /api/v1/batch_trade
